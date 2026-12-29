@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@700&display=swap");
+
+.co-stores {
+  padding: 40px 0 70px;
+  background: #fff;
+  text-align: left;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+.co-stores *, .co-stores *::before, .co-stores *::after { box-sizing: border-box; }
+.co-stores__container { width: min(100% - 32px, 1747px); margin: 0 auto; }
+
+.co-stores__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+.co-stores__title {
+  margin: 0;
+  color: #1e242e;
+  font: 700 42px/1.3 "Poppins", sans-serif;
+  letter-spacing: 0;
+}
+.co-stores__title::after {
+  content: "";
+  display: block;
+  width: 66px;
+  height: 5px;
+  margin: 8px 0 5px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #2196ff, #ffa800);
+}
+.co-stores__sub { margin: 0; color: #6b7280; font-size: 19px; }
+.co-stores__all {
+  padding: 16px 32px;
+  border: 1px solid #1e242e;
+  border-radius: 40px;
+  color: #1e242e;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.co-stores__all:hover { background: #1e242e; color: #fff; }
+
+.co-stores__body {
+  display: grid;
+  grid-template-columns: 425px minmax(0, 1fr);
+  gap: 27px;
+}
+
+/* Featured card */
+.co-stores__featured {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 543px;
+  padding: 45px 37px 37px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: linear-gradient(150deg, #1d2229 0%, #25336f 60%, #28429a 100%);
+  color: #dbe2f5;
+}
+.co-stores__featured::after {
+  content: "";
+  position: absolute;
+  right: -90px;
+  bottom: -100px;
+  width: 290px;
+  height: 290px;
+  border-radius: 50%;
+  background: rgba(33, 150, 255, 0.22);
+}
+.co-stores__featured > * { position: relative; z-index: 1; }
+.co-stores__tag {
+  color: #7cc8ff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.co-stores__featured-logo {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 125px;
+  margin-top: 23px;
+  border-radius: 18px;
+  background: #fff;
+  color: #1e242e;
+}
+.co-stores__featured-logo img { max-width: 70%; max-height: 85px; }
+.co-stores__featured p { margin: auto 0 22px; font-size: 18px; line-height: 1.55; }
+.co-stores__cta {
+  padding: 17px 30px;
+  border-radius: 40px;
+  background: #ffa500;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+}
+.co-stores__cta:hover { background: #e89400; }
+
+/* Logo grid */
+.co-stores__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 17px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.co-stores__card {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  min-height: 123px;
+  padding: 16px;
+  border: 1px solid #e6ebf3;
+  border-radius: 18px;
+  background: #fff;
+  color: #6b7280;
+  font-size: 14px;
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.co-stores__card img {
+  max-width: 82%;
+  max-height: 85px;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.75;
+  transition: filter 0.25s, opacity 0.25s;
+}
+.co-stores__card:hover, .co-stores__card:focus-visible {
+  border-color: #2196ff;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(30, 36, 46, 0.1);
+}
+.co-stores__card:hover img, .co-stores__card:focus-visible img { filter: none; opacity: 1; }
+
+/* ---------- Tablet / Mobile ---------- */
+@media (max-width: 1200px) {
+  .co-stores__body { grid-template-columns: 1fr; }
+  .co-stores__featured { min-height: 0; }
+  .co-stores__featured p { margin-top: 24px; }
+  .co-stores__grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 600px) {
+  .co-stores { padding: 20px 0 40px; }
+  .co-stores__head { margin-bottom: 22px; }
+  .co-stores__title { font-size: 26px; }
+  .co-stores__sub { font-size: 14px; }
+  .co-stores__all { padding: 10px 16px; font-size: 14px; }
+  .co-stores__featured { padding: 26px 20px; }
+  .co-stores__grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .co-stores__card { min-height: 90px; }
+}

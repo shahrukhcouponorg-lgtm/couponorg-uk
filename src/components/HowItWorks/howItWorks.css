@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400&family=Poppins:wght@700&display=swap");
+
+.co-how {
+  padding: 100px 16px 105px;
+  background: #eef1f6;
+  text-align: center;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+.co-how *, .co-how *::before, .co-how *::after { box-sizing: border-box; }
+
+.co-how__title {
+  margin: 0 0 10px;
+  color: #1e242e;
+  font: 700 42px/1.4 "Poppins", sans-serif;
+  letter-spacing: 0;
+}
+.co-how__sub { margin: 0; color: #6b7280; font-size: 19px; }
+
+.co-how__steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1775px;
+  margin: 35px auto 0;
+  padding: 0;
+  list-style: none;
+}
+.co-how__step { position: relative; }
+
+/* ek step se agle step tak dashed line */
+.co-how__step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 61px;
+  left: calc(50% + 57px);
+  width: calc(100% - 114px);
+  border-top: 2px dashed #c3dcf5;
+}
+
+.co-how__circle {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 115px;
+  height: 115px;
+  margin: 0 auto 25px;
+  border: 2px solid #2196ff;
+  border-radius: 50%;
+  background: #fff;
+  color: #2196ff;
+  animation: co-how-float 3s ease-in-out infinite;
+}
+.co-how__num {
+  position: absolute;
+  top: -5px;
+  right: -4px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffa500;
+  color: #1e242e;
+  font: 700 15px "Poppins", sans-serif;
+}
+.co-how__name {
+  margin: 0 0 7px;
+  color: #1e242e;
+  font: 700 22px/1.4 "Poppins", sans-serif;
+  letter-spacing: 0;
+}
+.co-how__text {
+  max-width: 290px;
+  margin: 0 auto;
+  color: #6b7280;
+  font-size: 17px;
+  line-height: 28px;
+}
+
+@keyframes co-how-float {
+  50% { transform: translateY(-6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .co-how__circle { animation: none; }
+}
+
+/* ---------- Tablet / Mobile ---------- */
+@media (max-width: 900px) {
+  .co-how__steps { grid-template-columns: repeat(2, 1fr); gap: 36px 12px; }
+  .co-how__step::after { display: none; }
+}
+@media (max-width: 600px) {
+  .co-how { padding: 45px 16px 50px; }
+  .co-how__title { font-size: 26px; }
+  .co-how__sub { font-size: 15px; }
+  .co-how__circle { width: 88px; height: 88px; margin-bottom: 16px; }
+  .co-how__name { font-size: 18px; }
+  .co-how__text { font-size: 14px; line-height: 22px; }
+}

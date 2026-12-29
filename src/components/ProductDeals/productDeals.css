@@ -1,0 +1,163 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Poppins:wght@600;700&display=swap");
+
+.co-products {
+  padding: 20px 0 70px;
+  background: #fff;
+  text-align: left;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+.co-products *, .co-products *::before, .co-products *::after { box-sizing: border-box; }
+.co-products__container { width: min(100% - 32px, 1766px); margin: 0 auto; }
+
+.co-products__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 55px;
+}
+.co-products__title {
+  margin: 0;
+  color: #1e242e;
+  font: 700 42px/1.3 "Poppins", sans-serif;
+  letter-spacing: 0;
+}
+.co-products__title::after {
+  content: "";
+  display: block;
+  width: 62px;
+  height: 5px;
+  margin: 8px 0 5px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #2196ff, #ffa800);
+}
+.co-products__sub { margin: 0; color: #6b7280; font-size: 19px; }
+
+.co-products__controls { display: flex; align-items: center; gap: 7px; }
+.co-products__tabs {
+  display: flex;
+  margin-right: 10px;
+  padding: 6px;
+  border-radius: 40px;
+  background: #eef1f6;
+}
+.co-products__tabs button {
+  height: 48px;
+  min-width: 78px;
+  border: 0;
+  border-radius: 40px;
+  background: transparent;
+  color: #6b7280;
+  font: 600 16px "Poppins", sans-serif;
+  cursor: pointer;
+}
+.co-products__tabs button[aria-pressed="true"] { background: #1e242e; color: #fff; }
+.co-products__arrow {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0 0 4px;
+  border: 1px solid #e6ebf3;
+  border-radius: 50%;
+  background: #fff;
+  color: #1e242e;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.co-products__arrow:not(:disabled):hover { background: #2196ff; color: #fff; }
+.co-products__arrow:disabled { opacity: 0.4; cursor: default; }
+
+.co-products__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 4 * 25px) / 5); /* desktop par 5 */
+  gap: 25px;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.co-products__track::-webkit-scrollbar { display: none; }
+
+.co-products__card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 13px 13px 17px;
+  border: 1px solid #e6ebf3;
+  border-radius: 22px;
+  background: #fff;
+  scroll-snap-align: start;
+}
+.co-products__media {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #eef1f6;
+}
+.co-products__media img {
+  width: 100%;
+  height: 100%;
+  padding: 8%;
+  object-fit: contain;
+  mix-blend-mode: multiply; /* photo ka halka background chhup jata hai */
+  transition: transform 0.35s;
+}
+.co-products__card:hover img { transform: scale(1.06); }
+.co-products__off {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  padding: 5px 11px;
+  border-radius: 10px;
+  background: #ffa500;
+  color: #1e242e;
+  font: 700 15px "Poppins", sans-serif;
+}
+.co-products__store { margin: 17px 7px 4px; color: #6b7280; font-size: 15px; }
+.co-products__store b { margin-right: 4px; color: #2196ff; }
+.co-products__name {
+  display: -webkit-box;
+  min-height: 2.6em;
+  margin: 0 7px 16px;
+  overflow: hidden;
+  color: #1e242e;
+  font: 600 18px/1.3 "Poppins", sans-serif;
+  letter-spacing: 0;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.co-products__price { display: flex; align-items: baseline; gap: 11px; margin: auto 7px 20px; }
+.co-products__price strong { color: #ffa500; font: 700 24px "Poppins", sans-serif; }
+.co-products__price del { color: #6b7280; font-size: 16px; }
+.co-products__btn {
+  display: block;
+  margin: 0 5px;
+  padding: 15px;
+  border-radius: 40px;
+  background: #1e242e;
+  color: #fff;
+  font: 600 18px "Poppins", sans-serif;
+  text-align: center;
+  text-decoration: none;
+}
+.co-products__btn:hover { background: #2196ff; }
+
+/* ---------- Tablet / Mobile ---------- */
+@media (max-width: 1400px) { .co-products__track { grid-auto-columns: calc((100% - 3 * 25px) / 4); } }
+@media (max-width: 1100px) { .co-products__track { grid-auto-columns: calc((100% - 2 * 25px) / 3); } }
+@media (max-width: 700px) {
+  .co-products { padding: 10px 0 40px; }
+  .co-products__head { margin-bottom: 22px; }
+  .co-products__title { font-size: 26px; }
+  .co-products__sub { font-size: 14px; }
+  .co-products__arrow { display: none; }
+  .co-products__track { grid-auto-columns: 75%; gap: 14px; }
+}
