@@ -1,6 +1,4 @@
-import { useProductSlider } from "./useProductSlider";
-import { PRODUCTS, SECTION } from "./productData";
-import "./productDeals.css";
+import { PRODUCTS, SECTION, useProductSlider } from "./home.js";
 
 function ProductCard({ item, region, symbol }) {
   // discount price se khud nikalta hai

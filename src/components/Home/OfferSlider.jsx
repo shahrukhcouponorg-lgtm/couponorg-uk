@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { useSlider } from "./useSlider";
-import "./offerSlider.css";
+import { useSlider } from "./home.js";
 
 const SITE = "https://www.couponorg.com";
 

@@ -1,5 +1,4 @@
-import { useSubscribe } from "./useSubscribe";
-import "./newsletter.css";
+import { useSubscribe } from "./home.js";
 
 export default function Newsletter() {
   const { email, setEmail, status, message, submit } = useSubscribe();

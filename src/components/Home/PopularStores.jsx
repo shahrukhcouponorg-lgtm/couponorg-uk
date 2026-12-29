@@ -1,5 +1,4 @@
-import { useFeaturedStore } from "./useFeaturedStore";
-import "./popularStores.css";
+import { useFeaturedStore } from "./home.js";
 
 /* ---------- Data: stores yahan badlo ---------- */
 const SITE = "https://www.couponorg.com";

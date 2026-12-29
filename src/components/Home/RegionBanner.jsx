@@ -1,4 +1,4 @@
-import "./regionBanner.css";
+
 
 /* ---------- Flags aur globe (SVG, koi image file nahi chahiye) ---------- */
 function IndiaFlag() {
@@ -51,7 +51,7 @@ const REGIONS = [
 export default function RegionBanner() {
   return (
     <section className="co-region">
-      <span className="co-region__ring" aria-hidden="true" />
+     
 
       <div className="co-region__box">
         <div>

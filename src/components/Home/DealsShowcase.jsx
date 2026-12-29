@@ -1,5 +1,4 @@
 
-import "./dealsShowcase.css";
 
 /* ---------- Data: images "public/deals/" folder mein rakho ---------- */
 const SITE = "https://www.couponorg.com";

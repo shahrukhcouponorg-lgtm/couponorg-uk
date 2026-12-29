@@ -1,15 +1,19 @@
+import "../components/Home/home.css";
 import Header from "../components/Header/header";
-import OfferSlider from "../components/OfferSlider/OfferSlider";
-import StatsCounter from "../components/StatsCounter/StatsCounter";
-import TopCategories from "../components/TopCategories/TopCategories";
-import PopularStores from "../components/PopularStores/PopularStores";
-import OfferCollections from "../components/OfferCollections/OfferCollections";
-import DealsShowcase from "../components/DealsShowcase/DealsShowcase";
-import Newsletter from "../components/Newsletter/Newsletter";
-import ProductDeals from "../components/ProductDeals/ProductDeals";
-import HowItWorks from "../components/HowItWorks/HowItWorks";
-import RegionBanner from "./RegionBanner";
+import Footer from "../components/Footer/Footer";
 
+import OfferSlider from "../components/Home/OfferSlider";
+import StatsCounter from "../components/Home/StatsCounter";
+import TopCategories from "../components/Home/TopCategories";
+import PopularStores from "../components/Home/PopularStores";
+import OfferCollections from "../components/Home/OfferCollections";
+import DealsShowcase from "../components/Home/DealsShowcase";
+import Newsletter from "../components/Home/Newsletter";
+import ProductDeals from "../components/Home/ProductDeals";
+import HowItWorks from "../components/Home/HowItWorks";
+import RegionBanner from "../components/Home/RegionBanner";
+import AboutTabs from "../components/Home/AboutTabs";
+import Faq from "../components/Home/Faq";
 
 export default function Home() {
   return (
@@ -26,7 +30,10 @@ export default function Home() {
         <ProductDeals />
         <HowItWorks />
         <RegionBanner />
+        <AboutTabs />
+        <Faq />
       </main>
+      <Footer />
     </>
   );
 }

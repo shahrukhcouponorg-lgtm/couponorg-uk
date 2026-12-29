@@ -1,4 +1,4 @@
-import "./howItWorks.css";
+
 
 const Icon = ({ children }) => (
   <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor"

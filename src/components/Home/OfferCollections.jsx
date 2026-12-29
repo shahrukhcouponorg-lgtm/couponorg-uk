@@ -1,4 +1,3 @@
-import "./offerCollections.css";
 
 /* ---------- Data: collections yahan badlo ---------- */
 const SITE = "https://www.couponorg.com";

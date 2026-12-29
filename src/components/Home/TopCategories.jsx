@@ -1,5 +1,4 @@
-import { useCategoryScroll } from "./useCategoryScroll";
-import "./topCategories.css";
+import { useCategoryScroll } from "./home.js";;
 
 /* ---------- Data: categories yahan badlo ---------- */
 const SITE = "https://www.couponorg.com";

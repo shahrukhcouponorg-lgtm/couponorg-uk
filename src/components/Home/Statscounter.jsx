@@ -1,5 +1,4 @@
-import { useCountUp } from "./useCountUp";
-import "./statsCounter.css";
+import { useCountUp } from "./home.js";
 
 /* ---------- Icons ---------- */
 const Icon = ({ children }) => (
