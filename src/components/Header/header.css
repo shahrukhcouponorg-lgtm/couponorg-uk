@@ -176,3 +176,11 @@
   .co-header__select { width: 80px; }
   .co-header__search input { font-size: 16px; padding: 0 10px; }
 }
+
+/* Desktop par chhota font */
+@media (min-width: 601px) {
+  .co-header__logo span { font-size: 34px; }
+  .co-header__link { font-size: 15px; }
+  .co-header__login { font-size: 15px; }
+  .co-header__search input { font-size: 15px; }
+}

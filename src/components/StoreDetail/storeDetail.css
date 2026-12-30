@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap");
+
+/* ========== Base ========== */
+.co-brand { font-family: "DM Sans", sans-serif; background: #eef1f6; color: #1e232e; text-align: left; --pad: clamp(16px, 3vw, 48px); }
+.co-brand *, .co-brand *::before, .co-brand *::after { box-sizing: border-box; }
+.co-brand a { text-decoration: none; }
+.co-brand a:focus-visible, .co-brand button:focus-visible, .co-brand input:focus-visible { outline: 3px solid #ffa000; outline-offset: 2px; }
+.co-brand h1, .co-brand h2, .co-brand h3, .co-brand p { margin: 0; }
+
+/* ========== SECTION: Brand hero ========== */
+.co-brand-hero { padding: 18px var(--pad) 36px; background: linear-gradient(110deg, #1e232e 40%, #28479c); color: #fff; }
+.co-brand-hero__crumb { font-size: 14px; color: #c3cbe0; }
+.co-brand-hero__crumb a { color: #c3cbe0; margin-right: 4px; }
+.co-brand-hero__crumb b { color: #fff; }
+.co-brand-hero__row { display: flex; align-items: center; gap: 28px; margin-top: 24px; }
+.co-brand-hero__row > div:last-child { min-width: 0; }
+.co-brand-hero__logo { flex: none; width: 200px; height: 130px; display: flex; align-items: center; justify-content: center; padding: 14px; background: #fff; border-radius: 16px; color: #1565c0; text-align: center; font-size: 22px; }
+.co-brand-hero__logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.co-brand-hero h1 { font-size: clamp(22px, 2.6vw, 32px); font-weight: 800; color: #fff; line-height: 1.25; }
+.co-brand-hero__count { margin-top: 8px !important; font-size: 15px; }
+.co-brand-hero__tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.co-brand-hero__tabs button { padding: 9px 22px; border: 1px solid #7884a8; border-radius: 9px; background: transparent; color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.co-brand-hero__tabs button[aria-pressed="true"] { background: #2196f3; border-color: #2196f3; color: #fff; }
+
+/* ========== Layout ========== */
+.co-brand-body { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 24px; align-items: start; padding: 24px var(--pad) 48px; }
+.co-brand-side, .co-brand-list { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.co-brand-box { padding: 22px; background: #fff; border-radius: 14px; }
+
+/* ========== SECTION: Sidebar ========== */
+.co-brand-box h3 { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid #e8ebf0; font-size: 14px; text-transform: uppercase; color: #1e232e; }
+.co-brand-box p { font-size: 14px; line-height: 1.6; color: #5b6272; }
+.co-brand-side__logos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.co-brand-side__logos a { height: 58px; display: flex; align-items: center; justify-content: center; padding: 6px; border: 1px solid #e8ebf0; border-radius: 9px; background: #fff; }
+.co-brand-side__logos a:hover { border-color: #2196f3; }
+.co-brand-side__logos img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.co-brand-banner { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-height: 140px; padding: 20px; border-radius: 14px; overflow: hidden; color: #fff; }
+.co-brand-banner span { font-size: 12px; font-weight: 700; text-transform: uppercase; }
+.co-brand-banner strong { font-size: 22px; }
+.co-brand-banner b { font-size: 15px; }
+.co-brand-banner img { width: calc(100% + 40px); margin: -20px; }
+
+/* ========== SECTION: Offer card ========== */
+.co-brand-card { padding: 20px 20px 0; background: #fff; border-radius: 14px; --accent: #2196f3; }
+.co-brand-card--offer { --accent: #43951f; }
+.co-brand-card--product { --accent: #c2410c; }
+.co-brand-card__top { display: grid; grid-template-columns: 88px minmax(0, 1fr) 240px; gap: 18px; align-items: start; padding-bottom: 16px; border-bottom: 1px solid #e8ebf0; }
+.co-brand-card__badge { border: 1px solid #e8ebf0; border-radius: 8px; overflow: hidden; text-align: center; }
+.co-brand-card__badge strong { display: flex; align-items: center; justify-content: center; min-height: 66px; padding: 6px; background: #f6f8fc; font-size: 21px; line-height: 1.15; color: var(--accent); }
+.co-brand-card__badge span { display: block; padding: 6px 2px; font-size: 12px; color: #5b6272; }
+.co-brand-card h2 { font-size: 18px; font-weight: 500; line-height: 1.4; color: #1e232e; overflow-wrap: anywhere; }
+.co-brand-card__btn { align-self: end; display: flex; height: 40px; border-radius: 6px; overflow: hidden; background: var(--accent); color: #fff; font-size: 13px; font-weight: 700; }
+.co-brand-card__btn span { flex: 1; display: flex; align-items: center; justify-content: center; }
+.co-brand-card__btn i { width: 74px; display: flex; align-items: center; justify-content: center; background: #e5e7eb; color: #1e232e; font-style: normal; clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%); }
+.co-brand-card__btn:hover { filter: brightness(1.08); }
+.co-brand-card__meta { display: flex; flex-wrap: wrap; gap: 22px; padding: 12px 0; font-size: 13px; color: #5b6272; }
+.co-brand-card__meta button { border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.co-brand-card__ok { color: #2e7d32; }
+.co-brand-card__details { padding: 0 0 14px; font-size: 14px; color: #5b6272; }
+.co-brand-empty a { display: inline-block; margin-top: 10px; font-weight: 700; color: #1565c0; }
+
+/* ========== SECTION: Subscribe box ========== */
+.co-brand-sub { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; padding: 24px; border-radius: 14px; background: linear-gradient(100deg, #1e232e 55%, #2a1c7a); color: #fff; }
+.co-brand-sub h3 { font-size: 22px; font-style: italic; color: #fff; }
+.co-brand-sub em, .co-brand-sub p { font-size: 13px; }
+.co-brand-sub form { flex: 1 1 280px; max-width: 430px; display: flex; flex-wrap: wrap; }
+.co-brand-sub input { flex: 1; min-width: 0; height: 42px; padding: 0 14px; border: 0; border-radius: 6px 0 0 6px; background: #fff; color: #1e232e; font: inherit; font-size: 14px; }
+.co-brand-sub button { height: 42px; padding: 0 22px; border: 0; border-radius: 0 6px 6px 0; background: #3d00ff; color: #fff; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.co-brand-sub small { flex-basis: 100%; margin-top: 8px; }
+
+/* ========== Mobile / tablet ========== */
+@media (max-width: 900px) {
+  .co-brand-body { grid-template-columns: minmax(0, 1fr); }
+  .co-brand-side { order: 2; }
+  .co-brand-side__logos { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+}
+@media (max-width: 600px) {
+  .co-brand-hero__row { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .co-brand-hero__logo { width: 150px; height: 96px; }
+  .co-brand-card__top { grid-template-columns: 80px minmax(0, 1fr); gap: 12px; }
+  .co-brand-card__btn { grid-column: 1 / -1; }
+  .co-brand-card h2 { font-size: 16px; }
+}

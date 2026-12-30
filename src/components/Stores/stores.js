@@ -1,7 +1,6 @@
 import { useState } from "react";
 
 const SITE = "https://www.couponorg.com";
-
 /* ---------- Data: stores yahan badlo ----------
    "Letter": [us letter ke total stores, "Naam;coupons;offers;slug|..."]
    Abhi har letter ke kuch hi stores hain (sample). */
@@ -40,7 +39,7 @@ export const LETTERS = ["All", ...Object.keys(RAW).sort((a, b) => (a === "#" ? -
 
 const COLORS = ["#1565c0", "#6a2ec2", "#00796b", "#c2410c", "#ad1457", "#2c3b93"];
 const colorOf = (name) => COLORS[(name.charCodeAt(0) + name.length) % COLORS.length];
-const link = (slug) => `${SITE}/coupon/${slug}/`;
+const link = (slug) => `/stores/${slug}`;
 
 export const POPULAR = [
   ["Amazon", "amazon", 8], ["Nike", "nike", 7], ["Adidas", "adidas", 8],
@@ -77,3 +76,6 @@ export function useStores() {
 
   return { letter, setLetter, query, setQuery, groups };
 }
+
+export const findStore = (slug) =>
+  [...Object.values(GROUPS).flatMap((g) => g.stores), ...POPULAR].find((s) => s.href === link(slug));

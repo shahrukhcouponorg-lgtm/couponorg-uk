@@ -131,3 +131,14 @@
   .co-footer li, .co-footer__brand p { font-size: 16px; }
   .co-footer__watermark { width: 92%; margin: 40px auto -20px; }
 }
+
+/* Desktop par chhota font */
+@media (min-width: 561px) {
+  .co-footer__news h2 { font-size: 24px; }
+  .co-footer__news p { font-size: 15px; }
+  .co-footer__field input, .co-footer__field button { font-size: 15px; }
+  .co-footer__logo { font-size: 34px; }
+  .co-footer__brand p, .co-footer li { font-size: 15px; }
+  .co-footer h3 { font-size: 16px; }
+  .co-footer__bottom .co-footer__inner { font-size: 14px; }
+}
