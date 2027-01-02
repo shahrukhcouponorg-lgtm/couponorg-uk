@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@600;700&display=swap");
+
+/* ========== Base ========== */
+.co-allcats { font-family: "DM Sans", sans-serif; background: #f4f6fb; color: #1e232e; text-align: left; --pad: clamp(16px, 3vw, 48px); }
+.co-allcats *, .co-allcats *::before, .co-allcats *::after { box-sizing: border-box; }
+.co-allcats a { text-decoration: none; }
+.co-allcats a:focus-visible, .co-allcats button:focus-visible { outline: 3px solid #ffa000; outline-offset: 2px; }
+.co-allcats h1, .co-allcats h2 { font-family: "Poppins", sans-serif; letter-spacing: 0; }
+.co-allcats p { margin: 0; }
+
+/* ========== Hero + search ========== */
+.co-allcats-hero { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 28px var(--pad) 56px; text-align: center; color: #d5dcec; font-size: 17px; background: linear-gradient(115deg, #1e232e 30%, #27438f); }
+.co-allcats .co-allcats-hero h1 { margin: 0; color: #fff; font-size: clamp(30px, 4vw, 44px); line-height: 1.2; }
+.co-allcats-hero__crumb { font-size: 14px; color: #c5cde0; }
+.co-allcats-hero__crumb a { color: inherit; }
+.co-allcats-search { display: flex; align-items: center; gap: 12px; width: 100%; max-width: 600px; height: 58px; margin-top: 8px; padding: 0 22px; border-radius: 30px; background: #fff; box-shadow: 0 12px 30px rgba(0, 0, 0, .25); }
+.co-allcats-search svg { width: 20px; height: 20px; flex: none; }
+.co-allcats-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: 16px "DM Sans", sans-serif; color: #1e232e; }
+.co-allcats-search:focus-within { outline: 3px solid #ffa000; }
+.co-allcats-hero__quick { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.co-allcats-hero__quick button { min-height: 44px; padding: 0 18px; border: 1px solid rgba(255, 255, 255, .35); border-radius: 22px; background: rgba(255, 255, 255, .1); color: #fff; font: 500 14px "DM Sans", sans-serif; cursor: pointer; }
+
+/* ========== Popular categories ========== */
+.co-allcats-body { display: flex; flex-direction: column; gap: 24px; padding: 44px var(--pad) 64px; }
+.co-allcats .co-allcats-body h2 { margin: 0; font-size: 26px; color: #1e232e; }
+.co-allcats-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 20px; }
+.co-allcats-card { display: flex; flex-direction: column; gap: 18px; padding: 22px; border: 1px solid #e5e9f2; border-radius: 18px; background: #fff; transition: box-shadow .2s, transform .2s; }
+.co-allcats-card:hover { box-shadow: 0 14px 30px rgba(30, 50, 110, .12); transform: translateY(-3px); }
+.co-allcats-card__head { display: flex; align-items: center; gap: 14px; color: #1e232e; }
+.co-allcats-card__icon { width: 52px; height: 52px; flex: none; display: grid; place-items: center; border-radius: 14px; }
+.co-allcats-card__icon svg { width: 26px; height: 26px; }
+.co-allcats-card__name { flex: 1; display: flex; flex-direction: column; }
+.co-allcats-card__name strong { font: 600 18px "Poppins", sans-serif; }
+.co-allcats-card__name small { font-size: 13px; color: #5f6777; }
+.co-allcats-card__arrow { font-size: 22px; color: #1565c0; }
+.co-allcats-card__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.co-allcats-card__chips a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 13px; border-radius: 20px; background: #eef2f9; color: #2f3747; font-size: 14px; }
+.co-allcats-card__chips a:hover { background: #1565c0; color: #fff; }
+.co-allcats-help { display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 26px; border-radius: 18px; background: linear-gradient(135deg, #1565c0, #3d00ff); color: #fff; font-size: 15px; line-height: 1.5; }
+.co-allcats-help strong { font: 600 20px "Poppins", sans-serif; }
+.co-allcats-help a { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 24px; background: #fff; color: #1e232e; font-weight: 700; }
+
+/* ========== More categories ========== */
+.co-allcats-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 14px; }
+.co-allcats-tiles a { display: flex; align-items: center; gap: 14px; min-height: 72px; padding: 0 18px; border: 1px solid #e5e9f2; border-radius: 14px; background: #fff; color: #1e232e; font-weight: 700; font-size: 15px; }
+.co-allcats-tiles a:hover { border-color: #2196f3; }
+.co-allcats-tiles span { width: 42px; height: 42px; flex: none; display: grid; place-items: center; border-radius: 12px; background: #eef2f9; }
+.co-allcats-tiles svg { width: 22px; height: 22px; }
+.co-allcats-none { padding: 48px; border-radius: 18px; background: #fff; text-align: center; font-size: 17px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .co-allcats-card { transition: none; }
+  .co-allcats-card:hover { transform: none; }
+}

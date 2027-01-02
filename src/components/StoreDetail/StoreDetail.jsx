@@ -14,7 +14,7 @@ function OfferCard({ offer, open, onToggle }) {
           <span>{KIND[offer.type]}</span>
         </div>
         <h2>{offer.title}</h2>
-        <a className="co-brand-card__btn" href={offer.href} target="_blank" rel="noreferrer">
+        <a className="co-brand-card__btn" href={offer.href}>
           <span>{ACTION[offer.type]}</span>
           {offer.type === "coupon" && <i aria-hidden="true">• •</i>}
         </a>

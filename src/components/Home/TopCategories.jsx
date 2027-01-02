@@ -39,7 +39,7 @@ export default function TopCategories() {
             onPointerMove={moveCursor} onPointerLeave={hideCursor}>
           {CATEGORIES.map((category) => (
             <li className="co-cats__item" key={category.slug}>
-              <a href={`${SITE}/coupon/${category.slug}/`} className="co-cats__link">
+              <a href={`/categories/${category.slug}`} className="co-cats__link">
                 <span className="co-cats__circle" data-view>
                   <img src={category.image} alt="" loading="lazy" />
                 </span>

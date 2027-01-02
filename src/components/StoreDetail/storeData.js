@@ -146,18 +146,50 @@ export const BANNERS = [
 
 const TYPES = { C: "coupon", O: "offer", P: "product" };
 
+/* Dummy offers: jin brands ka data nahi hai unke liye.
+   Sirf "npm run dev" mein dikhte hain, live build mein nahi. */
+const DUMMY = [
+  "7% OFF~coupon~7% Off Your Order~9140",
+  "25% OFF~coupon~25% Off Sitewide Orders~9999",
+  "~offer~Schedule your appointment~5412",
+  "~offer~Get a free estimate~8974",
+  "~offer~Same Day Services~8451",
+];
+
+/* Coupon codes: "offer-slug": "CODE". Naya code yahan add karo. */
+const CODES = {
+  "7-off-junk-removal-services": "1019",
+  "25-off-junk-removal-services-orders": "VISAREWARDS25",
+};
+
 export function getBrand(slug) {
   const brand = BRANDS[slug];
   const listed = findStore(slug);
+  const liveUrl = `${SITE}/coupon/${slug}/`;
+  const real = (brand?.offers || []).map((row) => {
+    const [off, type, title, used, path] = row.split("~");
+    return {
+      off, type: TYPES[type], title, used,
+      code: CODES[path] || "",
+      href: `/coupon/${slug}/${path}`,
+      liveHref: `${SITE}/coupon/coupon-code/${path}/`,
+    };
+  });
+  const dummy = DUMMY.map((row, i) => {
+    const [off, type, title, used] = row.split("~");
+    return {
+      off, type, title, used,
+      code: type === "coupon" ? `SAMPLE${parseInt(off, 10) || 10}` : "",
+      href: `/coupon/${slug}/dummy-${i}`,
+      liveHref: liveUrl,
+    };
+  });
   return {
     slug,
     name: brand?.name || listed?.name || slug,
     logo: brand?.logo ? logoUrl(brand.logo) : "",
-    liveUrl: `${SITE}/coupon/${slug}/`,
-    offers: (brand?.offers || []).map((row) => {
-      const [off, type, title, used, path] = row.split("~");
-      return { off, type: TYPES[type], title, used, href: `${SITE}/coupon/coupon-code/${path}/` };
-    }),
+    liveUrl,
+    offers: brand ? real : import.meta.env.DEV ? dummy : [],
   };
 }
 
